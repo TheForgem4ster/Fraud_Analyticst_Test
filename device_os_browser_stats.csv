@@ -1,0 +1,97 @@
+DeviceType,OperatingSystem,Browser,count,avg_fraud
+mobile,Android 13,Chrome,53,16.5
+desktop,Windows 11,Chrome,37,30.83076923076923
+mobile,iOS 16,Safari,32,15.633333333333333
+desktop,macOS 13,Safari,22,0.7
+desktop,Windows 10,Edge,16,3.35
+desktop,Windows 10,Firefox,6,
+desktop,Windows 10,Opera,5,43.575
+desktop,Linux,Safari,5,65.16666666666667
+mobile,macOS 13,Safari,5,70.0
+tablet,Android 13,Chrome,5,99.35
+tablet,macOS 12,Brave,5,
+mobile,iOS 15,Edge,5,
+mobile,Android 13,Brave,5,
+desktop,Android 12,Firefox,4,0.45
+desktop,macOS 13,Opera,4,
+tablet,Android 13,Opera,4,
+tablet,iOS 15,Chrome,4,0.0
+mobile,macOS 13,Opera,4,
+mobile,Android 13,Edge,4,
+mobile,Windows 11,Edge,3,2.5
+mobile,Android 12,Brave,3,
+mobile,Linux,Edge,3,12.0
+desktop,Linux,Opera,3,0.6
+desktop,Android 13,Opera,3,
+desktop,iOS 16,Firefox,3,4.6
+desktop,macOS 12,Edge,3,
+desktop,macOS 13,Chrome,3,
+desktop,macOS 12,Opera,3,
+desktop,iOS 15,Opera,3,34.3
+desktop,iOS 15,Safari,3,0.0
+desktop,Windows 11,Firefox,3,0.2
+tablet,Android 12,Edge,3,8.0
+tablet,iOS 16,Edge,3,
+mobile,macOS 13,Edge,3,25.0
+mobile,Windows 10,Firefox,3,
+tablet,Windows 11,Firefox,3,33.73333333333333
+tablet,Windows 11,Opera,3,
+tablet,macOS 13,Edge,3,6.0
+tablet,macOS 13,Firefox,2,
+tablet,Linux,Edge,2,5.4
+tablet,Linux,Safari,2,0.6
+tablet,Android 12,Safari,2,33.9
+tablet,macOS 12,Chrome,2,0.0
+desktop,Linux,Brave,2,0.1
+desktop,iOS 15,Firefox,2,2.4
+desktop,Windows 10,Chrome,2,17.1
+desktop,macOS 12,Brave,2,26.0
+desktop,macOS 13,Brave,2,
+desktop,Android 12,Brave,2,
+tablet,macOS 12,Edge,2,
+tablet,macOS 12,Safari,2,
+tablet,Windows 11,Brave,2,
+mobile,Windows 11,Safari,2,53.150000000000006
+mobile,Android 13,Firefox,2,4.0
+mobile,Windows 11,Chrome,2,93.30000000000001
+mobile,iOS 16,Brave,2,0.5
+desktop,macOS 13,Edge,2,9.0
+desktop,Linux,Edge,1,
+desktop,Android 12,Safari,1,38.5
+desktop,Android 13,Firefox,1,
+desktop,iOS 15,Edge,1,
+desktop,iOS 15,Brave,1,4.0
+desktop,Windows 11,Brave,1,
+desktop,Windows 11,Edge,1,
+desktop,macOS 12,Safari,1,
+desktop,iOS 16,Opera,1,
+desktop,Windows 11,Safari,1,
+desktop,iOS 16,Edge,1,5.0
+mobile,iOS 15,X-Browser,1,97.2
+mobile,iOS 16,Edge,1,
+mobile,iOS 15,Chrome,1,
+mobile,iOS 15,Firefox,1,
+mobile,iOS 15,Brave,1,0.1
+mobile,Windows 11,Firefox,1,
+mobile,Android 12,Firefox,1,
+mobile,Android 12,Opera,1,
+mobile,Linux,Chrome,1,
+mobile,Linux,Firefox,1,61.1
+mobile,Windows 10,Brave,1,
+mobile,Windows 10,Edge,1,
+mobile,macOS 12,Edge,1,
+mobile,macOS 12,Chrome,1,
+mobile,macOS 12,Brave,1,
+mobile,iOS 16,Firefox,1,
+tablet,Android 12,Brave,1,6.0
+mobile,macOS 12,Firefox,1,
+tablet,Android 12,Opera,1,
+tablet,Android 12,UnknownBrowser,1,90.6
+tablet,Windows 10,Brave,1,9.0
+tablet,Android 13,Safari,1,
+tablet,Android 13,Brave,1,48.9
+tablet,Windows 10,Chrome,1,
+tablet,iOS 16,Safari,1,
+tablet,macOS 12,Firefox,1,
+tablet,macOS 12,Opera,1,
+tablet,macOS 13,Brave,1,
